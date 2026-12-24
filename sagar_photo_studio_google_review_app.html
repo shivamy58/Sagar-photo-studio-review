@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Photo Studio | Share Your Review</title>
+    <!-- Tailwind CSS for clean, responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for a premium wedding studio feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAF8F5; /* Soft off-white warm background */
+            color: #1E293B; /* Dark slate text */
+        }
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Smooth fade animation when shuffling prompts */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center px-4 py-8 sm:py-12 selection:bg-amber-200 selection:text-slate-900">
+
+    <!-- Main Container Card -->
+    <main class="w-full max-w-md bg-white rounded-3xl shadow-xl shadow-amber-900/5 border border-amber-100/80 overflow-hidden">
+        
+        <!-- Top Gold Accent Bar -->
+        <div class="h-2 w-full bg-gradient-to-r from-amber-600 via-amber-400 to-amber-600"></div>
+
+        <div class="p-6 sm:p-8">
+            <!-- Header / Branding -->
+            <header class="text-center mb-6">
+                <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-amber-50 border border-amber-200/70 text-amber-600 mb-4 shadow-sm">
+                    <!-- Inline SVG Camera Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                </div>
+                <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+                    Sagar Photo Studio
+                </h1>
+                <p class="text-sm font-medium text-amber-700 mt-0.5">
+                    सागर फोटो स्टूडियो
+                </p>
+                <p class="text-sm text-slate-500 mt-1.5 font-medium">
+                    Apna anubhav humare saath share karein!
+                </p>
+                <p class="text-xs text-amber-700/80 mt-0.5">
+                    (Share your experience on Google)
+                </p>
+
+                <!-- 5 Star Visual -->
+                <div class="flex items-center justify-center gap-1 mt-3 text-amber-400" aria-hidden="true">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </div>
+            </header>
+
+            <!-- Dynamic Review Prompt Quote Card -->
+            <section class="relative bg-amber-50/60 border border-amber-200/70 rounded-2xl p-5 sm:p-6 mb-5">
+                <!-- Language Indicator Badge -->
+                <div class="flex justify-center mb-2 relative z-10">
+                    <span id="langBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800 border border-amber-200/80 uppercase tracking-wide">
+                        Hinglish
+                    </span>
+                </div>
+
+                <!-- Decorative Opening Quote -->
+                <span class="absolute top-2 left-4 font-serif-display text-5xl text-amber-300/70 leading-none select-none">&ldquo;</span>
+                
+                <div class="relative z-10 min-h-[100px] flex items-center justify-center">
+                    <p id="reviewText" class="text-slate-700 text-[15px] sm:text-base leading-relaxed text-center font-medium pt-1 animate-fade">
+                        <!-- Review prompt will be injected here via JS -->
+                    </p>
+                </div>
+
+                <!-- Decorative Closing Quote -->
+                <span class="absolute bottom-0 right-4 font-serif-display text-5xl text-amber-300/70 leading-none select-none">&rdquo;</span>
+            </section>
+
+            <!-- Subtle Language Filter Pills -->
+            <div class="flex items-center justify-center gap-1.5 mb-5" role="group" aria-label="Filter reviews by language">
+                <button type="button" data-filter="All" class="lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-amber-600 text-white shadow-sm cursor-pointer">
+                    All (100)
+                </button>
+                <button type="button" data-filter="English" class="lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 cursor-pointer">
+                    English
+                </button>
+                <button type="button" data-filter="Hinglish" class="lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 cursor-pointer">
+                    Hinglish
+                </button>
+                <button type="button" data-filter="Hindi" class="lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 cursor-pointer">
+                    हिंदी
+                </button>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col gap-3">
+                <!-- Primary Button -->
+                <button 
+                    id="copyAndReviewBtn" 
+                    type="button"
+                    class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 active:scale-[0.98] text-white font-semibold text-base shadow-md shadow-amber-600/20 transition-all duration-150 flex items-center justify-center gap-2 cursor-pointer"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                    </svg>
+                    <span>Copy &amp; Go to Google Review</span>
+                </button>
+
+                <!-- Secondary Shuffle Button -->
+                <button 
+                    id="shuffleBtn" 
+                    type="button"
+                    class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-slate-100 active:scale-[0.98] text-slate-700 border border-slate-200 font-medium text-sm transition-all duration-150 flex items-center justify-center gap-2 cursor-pointer"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                    </svg>
+                    <span>Naya Review Dekhein (Next Prompt)</span>
+                </button>
+            </div>
+
+            <!-- Simple 3-Step Instructions Footer -->
+            <footer class="mt-7 pt-5 border-t border-slate-100">
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="p-2 rounded-xl bg-slate-50/80">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold mb-1">1</span>
+                        <p class="text-[11px] leading-tight text-slate-600 font-medium">Review pasand karein</p>
+                    </div>
+                    <div class="p-2 rounded-xl bg-slate-50/80">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold mb-1">2</span>
+                        <p class="text-[11px] leading-tight text-slate-600 font-medium">Button dabayein</p>
+                    </div>
+                    <div class="p-2 rounded-xl bg-slate-50/80">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold mb-1">3</span>
+                        <p class="text-[11px] leading-tight text-slate-600 font-medium">Google par paste aur post karein</p>
+                    </div>
+                </div>
+                <p class="text-[11px] text-slate-400 text-center mt-4 leading-relaxed">
+                    Note: Post karne se pehle aap is text ko apni marzi se edit bhi kar sakte hain. Thank you for choosing Sagar Photo Studio!
+                </p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Toast Notification (Hidden by default) -->
+    <div 
+        id="toast" 
+        role="status" 
+        aria-live="polite"
+        class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-sm bg-slate-900 text-white text-sm font-medium px-4 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 opacity-0 pointer-events-none transition-all duration-300 translate-y-4"
+    >
+        <span class="flex-shrink-0 w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+        </span>
+        <span>Review copied! Opening Google Review...</span>
+    </div>
+
+    <script>
+        // ============================================================
+        // APNA REAL GOOGLE REVIEW LINK YAHAN PASTE KAREIN
+        // ============================================================
+        const GOOGLE_REVIEW_URL = "https://g.page/r/CWpboLcV8PXrEBI/review";
+
+        // 100 Unique Wedding Photography Review Prompts (34 English, 33 Hinglish, 33 Hindi)
+        const REVIEW_PROMPTS = [
+            // --- 34 ENGLISH REVIEWS ---
+            { lang: "English", text: "We booked Sagar Photo Studio for our wedding and every single moment was captured beautifully. Their team is very polite, punctual, and professional. Truly a wonderful experience!" },
+            { lang: "English", text: "The candid shots felt so natural and effortless. Sagar Photo Studio has a very hardworking and experienced team that knows exactly how to frame emotions. Highly recommended!" },
+            { lang: "English", text: "Our 12x36 NTR wedding album looks absolutely royal! The print sharpness, glossy finish, and premium cover quality exceeded all our expectations. Thank you so much!" },
+            { lang: "English", text: "Loved their drone coverage and cinematic wedding highlights! Watching our teaser still gives us goosebumps. On-time delivery and truly impressive editing work." },
+            { lang: "English", text: "Very creative photographers with the latest camera equipment. They guided us with easy, natural poses during our pre-wedding shoot. We had such a great time!" },
+            { lang: "English", text: "If you want stress-free wedding coverage with stunning results, go for Sagar Photo Studio. Their experienced staff handled every ceremony smoothly and respectfully." },
+            { lang: "English", text: "From Haldi and Sangeet to the wedding day, every photograph tells a beautiful story. Sagar Photo Studio delivered our complete album and video right on schedule." },
+            { lang: "English", text: "An extraordinarily hardworking team! Even during late-night wedding rituals, they stayed energetic, patient, and focused on getting the best angles. Five stars all the way!" },
+            { lang: "English", text: "Sagar Photo Studio transformed our wedding memories into a cinematic masterpiece. Their lighting, color grading, and attention to detail are truly next level." },
+            { lang: "English", text: "Everyone in our family appreciated how polite and cooperative the photographers were. They made even camera-shy guests feel comfortable and captured genuine smiles." },
+            { lang: "English", text: "Top-notch album design and crystal-clear 4K videography! Getting all our wedding deliverables on time without constant follow-ups was such a relief. Best studio in town!" },
+            { lang: "English", text: "Their pre-wedding shoot creativity blew us away. Unique poses, stunning locations, and top-tier lenses made our pictures look straight out of a magazine." },
+            { lang: "English", text: "Sagar Photo Studio offers the perfect blend of experience and modern photography trends. Their candid photography captured moments we didn't even notice happening!" },
+            { lang: "English", text: "Truly delighted with the custom glossy photo album we received. The thick sheets and vibrant colors will keep our wedding memories fresh for decades." },
+            { lang: "English", text: "They arrived before time for every single function and worked tirelessly till the very end. That kind of dedication and professionalism is rare to find these days." },
+            { lang: "English", text: "Our wedding reception looked grand and royal thanks to their sweeping drone shots and cinematic video angles. Definitely the most talented crew around." },
+            { lang: "English", text: "Sagar Photo Studio made our special day even more memorable. The team is humble, well-behaved, and genuinely passionate about their craft. Loved every picture!" },
+            { lang: "English", text: "Zero compromises on quality! They used advanced cameras, gimbals, and lighting setups to ensure every portrait looked sharp, bright, and balanced." },
+            { lang: "English", text: "Fast delivery, transparent pricing, and phenomenal output. We booked them for my sister's wedding and the whole family is super happy with the results." },
+            { lang: "English", text: "Their experienced photographers understand Indian wedding rituals deeply, so they never miss a single important tradition or family emotion." },
+            { lang: "English", text: "The cinematic wedding film felt like watching a Bollywood movie! Background music, slow-motion clips, and storytelling were done with sheer perfection." },
+            { lang: "English", text: "We felt so comfortable working with Sagar Photo Studio. They suggested graceful couple poses that looked completely natural rather than staged." },
+            { lang: "English", text: "Best decision of our wedding planning was hiring Sagar Photo Studio. Every photo is vibrant, sharp, and full of life. We couldn't have asked for better!" },
+            { lang: "English", text: "Hats off to their hardworking editing and shooting team! The photo selection process was smooth and the final 12x36 NTR album is a true keepsake." },
+            { lang: "English", text: "Friendly behavior, creative vision, and complete punctuality. Sagar Photo Studio delivers premium wedding photography that is truly worth every penny." },
+            { lang: "English", text: "Our guests kept asking who our photographers were because the team was so active and well-organized throughout the celebration. Brilliant work!" },
+            { lang: "English", text: "Amazing candid coverage during the varmala and vidai ceremonies. Every raw emotion was preserved with utmost grace and artistry." },
+            { lang: "English", text: "They brought high-end gear including drones and professional lighting that turned even simple outdoor venues into dreamy photography backdrops." },
+            { lang: "English", text: "Timely delivery and polite communication from day one till we received our albums. Sagar Photo Studio is a name you can trust completely." },
+            { lang: "English", text: "Pure elegance in every frame! Whether it was group family portraits or intimate couple shots, the consistency in quality was remarkable." },
+            { lang: "English", text: "Their senior photographers are true experts in lighting and composition. Every single image looks refined, crisp, and timeless." },
+            { lang: "English", text: "Thank you Sagar Photo Studio for turning our wedding festivities into lifelong treasures. We will definitely book you for all future family occasions!" },
+            { lang: "English", text: "The matte and glossy combination in our custom wedding album looks stunning. Everyone who visits our home praises the album quality." },
+            { lang: "English", text: "Exceptional service from a dedicated, experienced, and creative crew. Our entire wedding album feels like reliving those joyful days all over again!" },
+
+            // --- 33 HINGLISH REVIEWS ---
+            { lang: "Hinglish", text: "Sagar Photo Studio ki team ka kaam lajawab hai! Humari shaadi ki candid photography aur cinematic video bilkul movie jaise lag rahe hain. Humein bahut achha laga!" },
+            { lang: "Hinglish", text: "NTR 12x36 wedding album ki print quality dekh kar ghar mein sab khush ho gaye. Colors aur paper finish ekdum premium hai. Thank you Sagar Photo Studio!" },
+            { lang: "Hinglish", text: "Bahut hi hardworking aur experienced team hai. Pre-wedding shoot se lekar vidai tak har moment ko unhone itni khoobsurti se capture kiya. Dil se thank you!" },
+            { lang: "Hinglish", text: "Loved their drone coverage and cinematic highlights! Humara wedding teaser dekh kar abhi bhi goosebumps aa jaate hain. Time par delivery aur badiya behaviour." },
+            { lang: "Hinglish", text: "Sagar Photo Studio ne humari shaadi ki yaadon ko hamesha ke liye special bana diya. Staff bahut cooperative hai aur bilkul stress-free shoot karwate hain." },
+            { lang: "Hinglish", text: "Time par album aur video mil gaya, bina kisi follow-up ke. Quality aur editing dono top-notch hain. Har function ke liye 100% recommend karunga!" },
+            { lang: "Hinglish", text: "Unki photography aur drone shots ne humare function mein chaar chand laga diye. NTR 12x36 album design bahut hi classy aur modern hai." },
+            { lang: "Hinglish", text: "Candid poses aur natural expressions capture karne mein Sagar Photo Studio ka koi jawab nahi. Latest camera equipment aur genuinely humble staff." },
+            { lang: "Hinglish", text: "Shandar editing aur crystal-clear video quality! Humne apni sister ki shaadi ke liye book kiya tha aur poora experience ekdum 5-star raha." },
+            { lang: "Hinglish", text: "Bahut hi badiya team hai, har guest ke saath respect se pesh aaye aur sabse ache moments capture kiye. Wedding film dekh kar maza aa gaya!" },
+            { lang: "Hinglish", text: "Humare ghar ke har function ke liye ab sirf Sagar Photo Studio hi final hai. Unki punctuality, behaviour aur photography sabse best hai." },
+            { lang: "Hinglish", text: "Ekdum professional kaam aur time par delivery. Candid photography, cinematic film aur album—sab kuch perfection ke saath mila. Highly recommended!" },
+            { lang: "Hinglish", text: "Haldi, Mehendi aur Sangeet ki har photo itni vibrant aur clear aayi hai. Unke experienced photographers ko pata hai ki sahi angle kaise lena hai." },
+            { lang: "Hinglish", text: "Late night pheron ke time bhi team bilkul thaki nahi, poori mehnat aur dedication se har rasam ko cover kiya. Aisi hardworking team kam hi milti hai." },
+            { lang: "Hinglish", text: "Pre-wedding shoot mein unhone itne creative poses bataye ki humari saari photos ekdum magazine look de rahi hain. Humein kaam bahut pasand aaya!" },
+            { lang: "Hinglish", text: "Album cover ka premium design aur glossy pages dekh kar dil khush ho gaya. Price bhi reasonable hai aur quality mein koi compromise nahi." },
+            { lang: "Hinglish", text: "Sagar Photo Studio ki sabse badi khaasiyat hai unka friendly nature. Camera ke samne sharmate hue bhi unhone bahut hi natural photos click ki." },
+            { lang: "Hinglish", text: "Cinematic video mein background music aur slow-motion shots ka combination kamaal ka hai. Poori family baar-baar shaadi ki video dekh rahi hai!" },
+            { lang: "Hinglish", text: "Latest drone aur gimbal setup ki wajah se shaadi ki entry aur reception shots bilkul royal lag rahe hain. Truly value for money studio!" },
+            { lang: "Hinglish", text: "Humne Sagar Photo Studio ko online reviews dekh kar book kiya tha aur unhone humari expectations se kahin badhkar kaam kiya. Shabash team!" },
+            { lang: "Hinglish", text: "Har rasam ko samajh kar sahi waqt par click karna koi inse seekhe. Experience hold karte hain isliye ek bhi family photo miss nahi hui." },
+            { lang: "Hinglish", text: "Photography sirf kaam nahi, inke liye ek art hai. Color grading, lighting aur album layout sab kuch bilkul premium standard ka hai." },
+            { lang: "Hinglish", text: "Sagar Photo Studio se shoot karwa kar humein bahut achha laga. Time ke bilkul pakke hain aur sabhi staff members bahut polite hain." },
+            { lang: "Hinglish", text: "Meri shaadi ka highlight reel jisne bhi dekha, sabne studio ka number maanga. Candid shots aur drone coverage ekdum next level tha!" },
+            { lang: "Hinglish", text: "12x36 NTR sheet ki thickness aur print detailing kamaal ki hai. Saalon baad bhi ye photos bilkul nayi jaisi chamkengi." },
+            { lang: "Hinglish", text: "Bina kisi tension ke poora wedding function cover ho gaya. Sagar Photo Studio ki team apne kaam mein maahir aur bahut mehnati hai." },
+            { lang: "Hinglish", text: "Shaadi ke baad photo selection se lekar final album delivery tak poora process bahut smooth raha. Customer satisfaction inki first priority hai." },
+            { lang: "Hinglish", text: "Chhoti si chhoti family smile aur emotional vidai moments ko unhone itni saadgi aur khoobsurti se capture kiya hai. Dil jeet liya!" },
+            { lang: "Hinglish", text: "Best camera equipment aur updated lighting techniques use karte hain, isliye raat ke function ki photos bhi bilkul din jaisi clear aayi hain." },
+            { lang: "Hinglish", text: "Friendly behavior aur creative ideas ke liye full marks! Agar aap best wedding photographer dhoondh rahe hain to Sagar Photo Studio hi chunein." },
+            { lang: "Hinglish", text: "Unki team ne shaadi ke har din poora energy level maintain rakha. Aapki mehnat aur dedication ke liye bahut-bahut shukriya!" },
+            { lang: "Hinglish", text: "Engagement aur wedding dono ke liye book kiya tha aur dono baar result outstanding raha. Quality, speed aur behaviour sab A-grade hai." },
+            { lang: "Hinglish", text: "Sagar Photo Studio ke saath humara experience yaadgar raha. Har photo mein khushi aur asli emotions dikhai dete hain. Definitely 5 stars!" },
+
+            // --- 33 PURE HINDI (DEVANAGARI) REVIEWS ---
+            { lang: "Hindi", text: "सागर फोटो स्टूडियो का काम वाकई लाजवाब है। हमारी शादी की कैंडिड फोटोग्राफी और सिनेमैटिक वीडियो देखकर पूरा परिवार बेहद खुश है। हमें बहुत अच्छा लगा!" },
+            { lang: "Hindi", text: "बहुत ही मेहनती और अनुभवी टीम है। प्री-वेडिंग शूट से लेकर विदाई तक हर खास पल को इन्होंने बेहद खूबसूरती से कैमरे में कैद किया।" },
+            { lang: "Hindi", text: "12x36 एनटीआर (NTR) वेडिंग एल्बम की प्रिंट क्वालिटी और प्रीमियम कवर देखकर दिल खुश हो गया। रंग और फिनिशिंग बिल्कुल शानदार है।" },
+            { lang: "Hindi", text: "समय पर एल्बम और वीडियो की डिलीवरी मिली, बिना किसी परेशानी के। बेहतरीन क्वालिटी और शानदार एडिटिंग के लिए दिल से धन्यवाद!" },
+            { lang: "Hindi", text: "इनके ड्रोन कवरेज और सिनेमैटिक हाईलाइट्स ने हमारी शादी में चार चांद लगा दिए। शादी का टीज़र देखकर आज भी पुरानी यादें ताज़ा हो जाती हैं।" },
+            { lang: "Hindi", text: "सागर फोटो स्टूडियो की टीम का व्यवहार बहुत ही विनम्र और सहयोगी है। उन्होंने सभी मेहमानों के साथ सम्मान से पेश आकर बेहतरीन तस्वीरें लीं।" },
+            { lang: "Hindi", text: "लेटेस्ट कैमरा और आधुनिक लाइटिंग उपकरणों की वजह से रात के फंक्शन की तस्वीरें भी बिल्कुल साफ और चमकदार आई हैं। सर्वोत्तम कार्य!" },
+            { lang: "Hindi", text: "क्रिएटिव पोज़ और नेचुरल एक्सप्रेशन कैप्चर करने में इनकी टीम माहिर है। हमारी शादी की हर तस्वीर एक खूबसूरत कहानी बयां करती है।" },
+            { lang: "Hindi", text: "देर रात तक चले फेरों और रस्मों के दौरान भी पूरी टीम ने बिना थके पूरे जोश के साथ काम किया। इतनी मेहनती टीम आजकल कम ही मिलती है।" },
+            { lang: "Hindi", text: "हमारे घर के हर शुभ कार्य के लिए अब सिर्फ सागर फोटो स्टूडियो ही हमारी पहली पसंद है। क्वालिटी और व्यवहार दोनों में नंबर वन!" },
+            { lang: "Hindi", text: "शादी की सिनेमैटिक फिल्म बिल्कुल किसी बॉलीवुड मूवी जैसी बनी है। बैकग्राउंड म्यूजिक और स्लो-मोशन शॉट्स का चुनाव बेहतरीन था।" },
+            { lang: "Hindi", text: "हल्दी, मेहंदी और संगीत की हर तस्वीर बहुत ही जीवंत और स्पष्ट है। अनुभवी फोटोग्राफर्स होने के कारण एक भी महत्वपूर्ण रस्म नहीं छूटी।" },
+            { lang: "Hindi", text: "कस्टम फोटो एल्बम का डिज़ाइन बहुत ही क्लासी और मॉडर्न है। घर आने वाला हर मेहमान हमारी वेडिंग एल्बम की तारीफ किए बिना नहीं रहता।" },
+            { lang: "Hindi", text: "सागर फोटो स्टूडियो के साथ हमारा अनुभव बेहद यादगार रहा। समय की पाबंदी, विनम्र स्वभाव और उच्च गुणवत्ता का सही संगम।" },
+            { lang: "Hindi", text: "विदाई के भावुक पलों और वरमाला की रस्म को इन्होंने जिस खूबसूरती से कैद किया है, वह वाकई सराहनीय है। दिल से शुक्रिया!" },
+            { lang: "Hindi", text: "प्री-वेडिंग शूट में बहुत ही प्यारे और यूनिक पोज़ बताए गए। पूरी टीम बहुत क्रिएटिव है और काम के प्रति पूरी तरह समर्पित है।" },
+            { lang: "Hindi", text: "बेहतरीन कैमरा क्वालिटी और लाजवाब कलर ग्रेडिंग। अगर आप अपनी शादी को हमेशा के लिए यादगार बनाना चाहते हैं, तो यहीं से बुकिंग कराएं।" },
+            { lang: "Hindi", text: "फोटो सेलेक्शन से लेकर फाइनल एल्बम मिलने तक की पूरी प्रक्रिया बहुत ही आसान रही। सागर फोटो स्टूडियो की सेवा वाकई 5-स्टार है।" },
+            { lang: "Hindi", text: "इनके अनुभवी फोटोग्राफर्स को भारतीय शादी की हर रस्म की गहरी समझ है, इसलिए हर महत्वपूर्ण क्षण बिल्कुल सही समय पर कैद हुआ।" },
+            { lang: "Hindi", text: "ड्रोन शॉट्स और जिम्बल वीडियो ने हमारे रिसेप्शन को बेहद भव्य और शाही लुक दिया है। पूरे परिवार को आपका काम बहुत पसंद आया!" },
+            { lang: "Hindi", text: "कैमरे के सामने झिझक होने के बावजूद इन्होंने हमें इतना सहज महसूस कराया कि हर तस्वीर बिल्कुल स्वाभाविक और प्यारी आई है।" },
+            { lang: "Hindi", text: "उचित दाम में प्रीमियम क्वालिटी की फोटोग्राफी और वीडियोग्राफी। सागर फोटो स्टूडियो पूरी तरह से भरोसेमंद नाम है।" },
+            { lang: "Hindi", text: "बहन की शादी के लिए इनकी सेवाएं ली थीं और अनुभव उम्मीद से कहीं बेहतर रहा। पूरी टीम की मेहनत और लगन को सलाम!" },
+            { lang: "Hindi", text: "एल्बम के ग्लॉसी पेज और मोटी शीट क्वालिटी देखकर लगता है कि ये यादें कई दशकों तक बिल्कुल नई जैसी बनी रहेंगी।" },
+            { lang: "Hindi", text: "हर कार्यक्रम में समय से पहले पहुंचना और अंत तक पूरी ऊर्जा से काम करना इनकी पेशेवर कार्यशैली को दर्शाता है। बहुत बढ़िया!" },
+            { lang: "Hindi", text: "सगाई और शादी दोनों के फंक्शन इन्होंने बखूबी कवर किए। वीडियो की क्रिस्टल क्लियर क्वालिटी और शानदार एडिटिंग ने मन मोह लिया।" },
+            { lang: "Hindi", text: "परिवार के सभी बड़े-बुजुर्गों के साथ टीम का व्यवहार बहुत ही आदरणीय था। हर किसी ने आपके काम और स्वभाव की तारीफ की।" },
+            { lang: "Hindi", text: "सागर फोटो स्टूडियो ने हमारी शादी की खुशियों को हमेशा के लिए खूबसूरत तस्वीरों में संजो दिया। आपका तहे दिल से धन्यवाद!" },
+            { lang: "Hindi", text: "एडिटिंग टीम का काम बेहद साफ-सुथरा और कलात्मक है। हर फोटो की लाइटिंग और फ्रेमिंग एकदम परफेक्ट है।" },
+            { lang: "Hindi", text: "बेहतरीन अनुभव, मेहनती स्टाफ और समय पर काम। शादी और किसी भी बड़े फंक्शन के लिए मैं 100% सागर फोटो स्टूडियो की सलाह दूंगा।" },
+            { lang: "Hindi", text: "शादी का हाईलाइट वीडियो जिसने भी देखा, सबने फोटोग्राफर की जमकर तारीफ की। क्वालिटी के मामले में कोई समझौता नहीं किया गया।" },
+            { lang: "Hindi", text: "लेटेस्ट टेक्नोलॉजी और वर्षों के अनुभव का शानदार तालमेल। आपकी पूरी टीम को भविष्य के लिए ढेर सारी शुभकामनाएं!" },
+            { lang: "Hindi", text: "सच में बहुत अच्छा लगा! हमारी शादी को इतना खास और यादगार बनाने के लिए सागर फोटो स्टूडियो की पूरी टीम का बहुत-बहुत आभार।" }
+        ];
+
+        const STORAGE_KEY = "sagar_studio_shown_reviews_v2";
+        let currentIndex = -1;
+        let activeFilter = "All";
+        let toastTimer = null;
+
+        const reviewTextEl = document.getElementById("reviewText");
+        const langBadgeEl = document.getElementById("langBadge");
+        const copyAndReviewBtn = document.getElementById("copyAndReviewBtn");
+        const shuffleBtn = document.getElementById("shuffleBtn");
+        const toastEl = document.getElementById("toast");
+        const filterBtns = document.querySelectorAll(".lang-filter-btn");
+
+        /**
+         * Returns the badge display label and Tailwind classes for a given language.
+         */
+        function getBadgeMeta(lang) {
+            if (lang === "Hindi") {
+                return { label: "हिंदी (Hindi)", cls: "bg-orange-100 text-orange-800 border-orange-200/80" };
+            }
+            if (lang === "English") {
+                return { label: "English", cls: "bg-blue-50 text-blue-700 border-blue-200/80" };
+            }
+            return { label: "Hinglish", cls: "bg-amber-100 text-amber-800 border-amber-200/80" };
+        }
+
+        /**
+         * Retrieves the list of already-shown prompt indices from localStorage.
+         */
+        function getShownIndices() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                const parsed = raw ? JSON.parse(raw) : [];
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (err) {
+                return [];
+            }
+        }
+
+        /**
+         * Saves the updated list of shown prompt indices to localStorage.
+         */
+        function saveShownIndices(indices) {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(indices));
+            } catch (err) {
+                // Ignore storage quota or private browsing errors
+            }
+        }
+
+        /**
+         * Picks a unique random review prompt matching the active language filter
+         * that hasn't been shown yet on this device. Resets that pool automatically once exhausted.
+         */
+        function pickNextUniquePrompt() {
+            let shown = getShownIndices();
+
+            // Filter master indices by active language
+            const matchingIndices = [];
+            for (let i = 0; i < REVIEW_PROMPTS.length; i++) {
+                if (activeFilter === "All" || REVIEW_PROMPTS[i].lang === activeFilter) {
+                    matchingIndices.push(i);
+                }
+            }
+
+            // Build pool of unseen indices within the current filter
+            let available = matchingIndices.filter(i => !shown.includes(i) && i !== currentIndex);
+
+            // Reset only this filter's seen items if all have been viewed
+            if (available.length === 0) {
+                shown = shown.filter(i => !matchingIndices.includes(i));
+                available = matchingIndices.filter(i => i !== currentIndex);
+                if (available.length === 0) available = matchingIndices;
+            }
+
+            const randomIdx = available[Math.floor(Math.random() * available.length)];
+            currentIndex = randomIdx;
+
+            shown.push(randomIdx);
+            saveShownIndices(shown);
+
+            renderPrompt(REVIEW_PROMPTS[randomIdx]);
+        }
+
+        /**
+         * Updates the quote card text and language indicator badge with a smooth fade-in animation.
+         */
+        function renderPrompt(item) {
+            reviewTextEl.classList.remove("animate-fade");
+            // Force reflow to restart CSS animation
+            void reviewTextEl.offsetWidth;
+            reviewTextEl.textContent = item.text;
+            reviewTextEl.classList.add("animate-fade");
+
+            const meta = getBadgeMeta(item.lang);
+            langBadgeEl.textContent = meta.label;
+            langBadgeEl.className = `inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold border uppercase tracking-wide ${meta.cls}`;
+        }
+
+        // Event: Language filter pill selection
+        filterBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                activeFilter = btn.getAttribute("data-filter");
+                filterBtns.forEach(b => {
+                    if (b === btn) {
+                        b.className = "lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-amber-600 text-white shadow-sm cursor-pointer";
+                    } else {
+                        b.className = "lang-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 cursor-pointer";
+                    }
+                });
+                pickNextUniquePrompt();
+            });
+        });
+
+        /**
+         * Copies text to clipboard using execCommand fallback for maximum compatibility
+         * across older mobile browsers and embedded WebViews.
+         */
+        function copyTextToClipboard(text) {
+            return new Promise((resolve) => {
+                // Primary fallback using hidden textarea (works reliably in iFrames & older mobile browsers)
+                try {
+                    const textArea = document.createElement("textarea");
+                    textArea.value = text;
+                    textArea.setAttribute("readonly", "");
+                    textArea.style.position = "fixed";
+                    textArea.style.top = "-9999px";
+                    textArea.style.left = "-9999px";
+                    document.body.appendChild(textArea);
+                    textArea.focus();
+                    textArea.select();
+                    textArea.setSelectionRange(0, textArea.value.length);
+                    const successful = document.execCommand("copy");
+                    document.body.removeChild(textArea);
+                    if (successful) {
+                        resolve(true);
+                        return;
+                    }
+                } catch (err) {
+                    // Continue to Clipboard API fallback
+                }
+
+                // Modern Clipboard API fallback
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text)
+                        .then(() => resolve(true))
+                        .catch(() => resolve(false));
+                } else {
+                    resolve(false);
+                }
+            });
+        }
+
+        /**
+         * Shows the toast notification briefly at the bottom of the screen.
+         */
+        function showToast() {
+            clearTimeout(toastTimer);
+            toastEl.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+            toastEl.classList.add("opacity-100", "translate-y-0");
+
+            toastTimer = setTimeout(() => {
+                toastEl.classList.remove("opacity-100", "translate-y-0");
+                toastEl.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+            }, 3000);
+        }
+
+        // Event: Copy & Go to Google Review
+        copyAndReviewBtn.addEventListener("click", async () => {
+            const textToCopy = reviewTextEl.textContent.trim();
+            await copyTextToClipboard(textToCopy);
+            showToast();
+
+            // Open Google Review link in a new tab after a short 1-second delay
+            setTimeout(() => {
+                window.open(GOOGLE_REVIEW_URL, "_blank", "noopener,noreferrer");
+            }, 1000);
+        });
+
+        // Event: Shuffle / Show Another Review
+        shuffleBtn.addEventListener("click", () => {
+            pickNextUniquePrompt();
+        });
+
+        // Initialize with a unique random prompt on page load
+        window.addEventListener("DOMContentLoaded", () => {
+            pickNextUniquePrompt();
+        });
+    </script>
+</body>
+</html>
